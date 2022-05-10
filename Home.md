@@ -1,5 +1,16 @@
-#วิธีrun
-testใส่เบอร์มือถือ:0614194945 OTP:6887
+# วิธีrun
+1.clone projectนี้ หรือใช้คำสั่ง `git clone https://github.com/fluke1352/finaltestdevtools.git`  
+2.เข้าไปในโฟร์เดอร์ที่cloneมา  
+3.เปิดcmdและใช้คำสั่ง docker compose up -d หรือ docker-compose up -d  
+4.เปิด http://localhost:3001/เพื่อทดสอบfrontend   
+testใส่เบอร์มือถือ:0614194945 OTP:6887  
+5.เปิดpostmanแล้วtestตามภาพทั้งหมด  
+![](https://media.discordapp.net/attachments/947117263465615412/973537109904343100/unknown.png?width=1231&height=670)
+ทดสอบเพื่อนำข้อมูลลงฐานข้อมูล  
+![](https://media.discordapp.net/attachments/947117263465615412/973537534888009798/unknown.png?width=1135&height=670)
+ทดสอบOTPว่าถูกไหม  
+![](https://media.discordapp.net/attachments/947117263465615412/973538566581911552/unknown.png?width=1119&height=670)
+ทดสอบเพื่อดูว่ามีเบอร์อยู่ไหม   
 
 # flow กรอกข้อมูลลงทะเบียนเพื่อรับวักซีน
 
