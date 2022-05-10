@@ -11,6 +11,7 @@ testใส่เบอร์มือถือ:0614194945 OTP:6887
 ทดสอบOTPว่าถูกไหม  
 ![](https://media.discordapp.net/attachments/947117263465615412/973538566581911552/unknown.png?width=1119&height=670)
 ทดสอบเพื่อดูว่ามีเบอร์อยู่ไหม   
+6.เปิด http://localhost:9090/ เพื่อดู prometheus  
 
 # flow กรอกข้อมูลลงทะเบียนเพื่อรับวักซีน
 
